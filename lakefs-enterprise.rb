@@ -5,13 +5,13 @@
 class LakefsEnterprise < Formula
   desc "lakeFS Enterprise provides Git-like data version control with enterprise features including RBAC, SSO, and data replication."
   homepage "https://lakefs.io"
-  version "1.113.0"
+  version "1.114.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://treeverse-clients-us-east.s3.amazonaws.com/lakefs-enterprise/1.113.0/lakefs-enterprise_1.113.0_Darwin_x86_64.tar.gz"
-      sha256 "61f71e8d257f690b07abf9a98964753bcd56a7bea33909b53199cf192d611f9a"
+      url "https://treeverse-clients-us-east.s3.amazonaws.com/lakefs-enterprise/1.114.0/lakefs-enterprise_1.114.0_Darwin_x86_64.tar.gz"
+      sha256 "f5fe609f1f86a8975f840f8ca02cd3d3a6a13eac5afb3402356dd231679266df"
 
       define_method(:install) do
         bin.install "lakectl"
@@ -19,8 +19,8 @@ class LakefsEnterprise < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://treeverse-clients-us-east.s3.amazonaws.com/lakefs-enterprise/1.113.0/lakefs-enterprise_1.113.0_Darwin_arm64.tar.gz"
-      sha256 "9f323d2f44718adeb5e8911d758c359461ff6d8101d9ce6871fdbffcc42f6dcf"
+      url "https://treeverse-clients-us-east.s3.amazonaws.com/lakefs-enterprise/1.114.0/lakefs-enterprise_1.114.0_Darwin_arm64.tar.gz"
+      sha256 "ff9e8e90fcb0f0e62e9a75636e675054c347c36813f01f6ebfc341764f1aa08f"
 
       define_method(:install) do
         bin.install "lakectl"
@@ -31,16 +31,16 @@ class LakefsEnterprise < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://treeverse-clients-us-east.s3.amazonaws.com/lakefs-enterprise/1.113.0/lakefs-enterprise_1.113.0_Linux_x86_64.tar.gz"
-      sha256 "4d600a09908fbfb2b9d906430468ac5e1ff517af53472a06c9b698733b025ad7"
+      url "https://treeverse-clients-us-east.s3.amazonaws.com/lakefs-enterprise/1.114.0/lakefs-enterprise_1.114.0_Linux_x86_64.tar.gz"
+      sha256 "41c3c10ada902c4057b4f85509850777a301248379a2e47fc4a7808e6fc9a4ee"
       define_method(:install) do
         bin.install "lakectl"
         bin.install "lakefs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://treeverse-clients-us-east.s3.amazonaws.com/lakefs-enterprise/1.113.0/lakefs-enterprise_1.113.0_Linux_arm64.tar.gz"
-      sha256 "548505351645acf072d33a02f7161f01f3a53c7a1c6bbd3df025ffa17cef63ef"
+      url "https://treeverse-clients-us-east.s3.amazonaws.com/lakefs-enterprise/1.114.0/lakefs-enterprise_1.114.0_Linux_arm64.tar.gz"
+      sha256 "8d77c660ca7b7f4270e33258453ead62d9d25643c65b0f96e096b1403d545593"
       define_method(:install) do
         bin.install "lakectl"
         bin.install "lakefs"
