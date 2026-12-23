@@ -5,12 +5,12 @@
 class Lakefs < Formula
   desc "lakeFS is a source-available tool that transforms your object storage into a Git-like repository. It enables you to manage your data lake the way you manage your code."
   homepage "https://github.com/treeverse/lakefs"
-  version "1.89.0"
+  version "1.89.1"
 
   on_macos do
     on_intel do
-      url "https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Darwin_x86_64.tar.gz"
-      sha256 "e84b1c6f93654b5190a444bbf273deaaf16fbd226e6f5192c35cb99a1b331c85"
+      url "https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Darwin_x86_64.tar.gz"
+      sha256 "9d3b6b1e16c8a6ff85bf094eb84f7ffac2aec2bb384e312cbab4a3b5fb1ae3b6"
 
       def install
         bin.install "lakectl"
@@ -18,8 +18,8 @@ class Lakefs < Formula
       end
     end
     on_arm do
-      url "https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Darwin_arm64.tar.gz"
-      sha256 "707d212a8b2bf6bb476aec0e07945514201a950eaacc91122577ff247b02ea20"
+      url "https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Darwin_arm64.tar.gz"
+      sha256 "9e7428ca47f3cad55d47c2ce5e5f43e187a801b6630013a9c7aa800f0e85e11b"
 
       def install
         bin.install "lakectl"
@@ -31,8 +31,8 @@ class Lakefs < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Linux_x86_64.tar.gz"
-        sha256 "c2c8861c8068bf21b24985145d85dfbcc6ab08d73d65eb3be9534cd5c4a66df1"
+        url "https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Linux_x86_64.tar.gz"
+        sha256 "464bbc280ec29ad99e8e3aa1c3f9a89172300ec2b5f6eb59dae8622b53cfa29f"
 
         def install
           bin.install "lakectl"
@@ -42,8 +42,8 @@ class Lakefs < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Linux_arm64.tar.gz"
-        sha256 "44a33fc609d35e86747832e8475d518e2e6849ec5ffefd4345042a175e65a5f5"
+        url "https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Linux_arm64.tar.gz"
+        sha256 "fea6b111edcb67ad60ca30da26ab28be88386890ae518d3f19487de7649b1189"
 
         def install
           bin.install "lakectl"
